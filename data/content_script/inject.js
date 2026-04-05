@@ -33,23 +33,21 @@ if (!background) {
   var config = {
     "action": function (e) {
       const videos = [...document.querySelectorAll("video")];
+      let updated = false;
       /*  */
-      if (videos) {
-        if (videos.length) {
-          for (let i = 0; i < videos.length; i++) {
-            const video = videos[i];
-            const flag_1 = video.paused === false;
-            const flag_2 = video.playbackRate !== e.playbackRate;
-            /*  */
-            if (flag_1 && flag_2) {
-              video.playbackRate = e.playbackRate;
-            }
-            /*  */
-            if (window === window.top) {
-              background.send("playbackrate-success");
-            }
+      if (videos && videos.length) {
+        for (let i = 0; i < videos.length; i++) {
+          const video = videos[i];
+          if (video && video.playbackRate !== e.playbackRate) {
+            video.playbackRate = e.playbackRate;
           }
+          /*  */
+          updated = true;
         }
+      }
+      /*  */
+      if (updated && window === window.top) {
+        background.send("playbackrate-success");
       }
     }
   };  

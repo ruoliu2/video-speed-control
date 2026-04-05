@@ -1,0 +1,16 @@
+dist/
+build/
+
+# Generated Safari/Xcode output
+safari/
+
+# Xcode local state
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# macOS noise
+.DS_Store
+
+.omx

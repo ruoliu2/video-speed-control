@@ -1,17 +1,11 @@
 {
-"update_url": "https://clients2.google.com/service/update2/crx",
-
   "version": "0.1.5",
   "manifest_version": 3,
-  "offline_enabled": true,
   "name": "Video Speed Control",
   "host_permissions": ["*://*.youtube.com/*"],
   "permissions": ["storage", "activeTab", "scripting"],
   "homepage_url": "https://mybrowseraddon.com/video-speed-control.html",
   "description": "Easily control HTML5 video playback speed via toolbar popup",
-  "commands": {
-    "_execute_action": {}
-  },
   "background": {
     "service_worker": "background.js"
   },

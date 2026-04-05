@@ -59,9 +59,9 @@ var background = {
 
 var config = {
   "slider": {
-    "min": 0.07,
+    "min": 0.0625,
     "max": 16.0,
-    "step": 0.1
+    "step": 0.01
   },
   "render": function (e) {
     document.documentElement.setAttribute("theme", e.theme !== undefined ? e.theme : "light");
